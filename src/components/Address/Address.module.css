@@ -1,0 +1,35 @@
+.address {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #e0e0e0;
+  margin: 0;
+  white-space: pre-line;
+  word-break: break-word;
+}
+
+@media (max-width: 1024px) {
+  .address {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .address {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .address {
+    font-size: 13px;
+    white-space: normal;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 360px) {
+  .address {
+    font-size: 12px;
+  }
+}

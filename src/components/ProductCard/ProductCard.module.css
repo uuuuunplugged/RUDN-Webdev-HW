@@ -1,32 +1,4 @@
-.section-title {
-  font-size: 48px;
-  font-weight: 500;
-  color: #2e363e;
-  text-align: center;
-  margin-bottom: 60px;
-}
-
-.products-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-@media (max-width: 1024px) {
-  .products-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 768px) {
-  .products-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-.product-card {
+.productCard {
   width: 380px;
   margin: 0 auto;
   background: #fff;
@@ -38,31 +10,31 @@
   transition: transform 0.2s ease;
 }
 
-.product-card:hover {
+.productCard:hover {
   transform: translateY(-5px);
 }
 
-.product-thumb img {
+.productThumb img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.product-info {
+.productInfo {
   padding: 50px 44px;
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
-.product-name {
+.productName {
   font-size: 24px;
   font-weight: 600;
   color: #2e363e;
   max-width: 247px;
 }
 
-.product-text {
+.productText {
   font-size: 16px;
   line-height: 1.5;
   color: #5a5a5a;
@@ -70,19 +42,19 @@
   margin-bottom: 12px;
 }
 
-.product-bottom {
+.productBottom {
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
-.product-cost {
+.productCost {
   font-size: 24px;
   font-weight: 500;
   color: #434b53;
 }
 
-.product-btn {
+.productBtn {
   display: inline-block;
   width: 163px;
   padding: 20px 40px;
@@ -94,11 +66,62 @@
   border-radius: 8px;
   text-decoration: none;
   transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
-  animation: pulse 1.5s ease-in-out infinite;
+  border: none;
+  cursor: pointer;
 }
 
-.product-btn:hover {
+.productBtn:hover {
   background-color: #2e363e;
   color: #fff;
   transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .productInfo {
+    padding: 40px 30px;
+  }
+
+  .productName {
+    font-size: 22px;
+  }
+
+  .productText {
+    font-size: 15px;
+  }
+
+  .productCost {
+    font-size: 22px;
+  }
+
+  .productBtn {
+    width: 100%;
+    max-width: 163px;
+    padding: 18px 35px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .productInfo {
+    padding: 30px 20px;
+  }
+
+  .productName {
+    font-size: 20px;
+    max-width: 100%;
+  }
+
+  .productText {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .productCost {
+    font-size: 20px;
+  }
+
+  .productBtn {
+    padding: 16px 30px;
+    font-size: 15px;
+  }
 }

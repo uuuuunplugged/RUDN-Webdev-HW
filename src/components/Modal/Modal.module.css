@@ -1,8 +1,4 @@
-.is-hidden {
-  display: none !important;
-}
-
-.modal-backdrop {
+.modalBackdrop {
   position: fixed;
   inset: 0;
   background: rgba(6, 5, 5, 0.1);
@@ -12,16 +8,7 @@
   z-index: 9999;
 }
 
-.p {
-font-weight: 500;
-font-size: 21px;
-line-height: 143%;
-text-align: center;
-color: #2e363e;
- margin-bottom: 20px;
-}
-
-.modal-container {
+.modalContainer {
   background: #fff;
   padding: 35px 40px;
   border-radius: 10px;
@@ -37,7 +24,7 @@ color: #2e363e;
   align-items: center;
 }
 
-.modal-close {
+.modalClose {
   position: absolute;
   top: 12px;
   right: 12px;
@@ -46,32 +33,44 @@ color: #2e363e;
   height: 40px;
   font-size: 40px;
   background: none;
+  cursor: pointer;
+  color: #2e363e;
+  line-height: 1;
+  transition: color 0.2s ease;
 }
 
-.modal-head {
+.modalClose:hover {
+  color: #FED84C;
+}
+
+.modalHead {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 5px;
   width: 100%;
+  margin-bottom: 20px;
 }
 
-.modal-head h3 {
-font-family: var(--font-family);
-font-weight: 500;
-font-size: 21px;
-line-height: 143%;
-color: #2e363e;
+.modalTitle {
+  font-family: var(--font-family, 'Montserrat', sans-serif);
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 143%;
+  color: #2e363e;
+  text-align: center;
+  margin: 0;
 }
 
-.modal-head p {
+.modalDesc {
   font-weight: 400;
   font-size: 16px;
   color: #444;
   text-align: center;
+  margin: 0 0 20px 0;
 }
 
-.input-rows {
+.inputRows {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
@@ -79,71 +78,82 @@ color: #2e363e;
   width: 100%;
 }
 
-.input-rows input {
- border: 1px solid #000;
-border-radius: 5px;
-padding: 20px 35px;
+.inputRows input {
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 20px 35px;
+  font-size: 16px;
+  font-family: 'Montserrat', sans-serif;
+  transition: border-color 0.2s ease;
 }
 
-.input-rows input:focus {
+.inputRows input:focus {
+  outline: none;
   border-color: #fdd835;
 }
 
-.privacy-agree {
+.privacyAgree {
   display: flex;
   align-items: center;
   font-size: 14px;
   color: #333;
   gap: 8px;
   padding-bottom: 20px;
+  width: 100%;
+  cursor: pointer;
 }
 
-.privacy-agree input[type="checkbox"] {
+.privacyAgree input[type="checkbox"] {
   width: 17px;
   height: 17px;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
-.modal-submit {
+.modalSubmit {
   border-radius: 5px;
-padding: 13px 34px;
-background: #fed84c;
-font-family: var(--font-family);
-font-weight: 500;
-font-size: 21px;
-line-height: 143%;
-color: #2e363e;
-display: flex;
-justify-content: center;
-align-self: center;
-border: none;
-text-align: center;
-margin: 0 auto;
+  padding: 13px 34px;
+  background: #fed84c;
+  font-family: var(--font-family, 'Montserrat', sans-serif);
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 143%;
+  color: #2e363e;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  border: none;
+  text-align: center;
+  margin: 0 auto;
+  cursor: not-allowed;
+  opacity: 0.6;
+  transition: all 0.3s ease;
 }
 
-.modal-submit.active {
+.modalSubmit.active {
   cursor: pointer;
+  opacity: 1;
 }
 
-.modal-submit.active:hover {
+.modalSubmit.active:hover {
   background-color: #2e363e;
   color: #fff;
   transform: scale(1.03);
 }
 
 @media (max-width: 768px) {
-  .modal-container {
+  .modalContainer {
     width: 70vw;
     min-width: 40vw;
   }
 }
 
 @media (max-width: 580px) {
-  .modal-container {
+  .modalContainer {
     width: 90vw;
     padding: 25px 20px;
   }
-  .input-rows {
+  .inputRows {
     grid-template-columns: 1fr;
   }
 }
