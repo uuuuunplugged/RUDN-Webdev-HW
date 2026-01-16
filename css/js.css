@@ -1,0 +1,149 @@
+.is-hidden {
+  display: none !important;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 5, 5, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.p {
+font-weight: 500;
+font-size: 21px;
+line-height: 143%;
+text-align: center;
+color: #2e363e;
+ margin-bottom: 20px;
+}
+
+.modal-container {
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 10px;
+  width: 50vw;
+  max-width: 600px;
+  min-width: 40vw;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  width: 40px;
+  height: 40px;
+  font-size: 40px;
+  background: none;
+}
+
+.modal-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+}
+
+.modal-head h3 {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 21px;
+line-height: 143%;
+color: #2e363e;
+}
+
+.modal-head p {
+  font-weight: 400;
+  font-size: 16px;
+  color: #444;
+  text-align: center;
+}
+
+.input-rows {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 40px 0;
+  width: 100%;
+}
+
+.input-rows input {
+ border: 1px solid #000;
+border-radius: 5px;
+padding: 20px 35px;
+}
+
+.input-rows input:focus {
+  border-color: #fdd835;
+}
+
+.privacy-agree {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+
+.privacy-agree input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.modal-submit {
+  border-radius: 5px;
+padding: 13px 34px;
+background: #fed84c;
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 21px;
+line-height: 143%;
+color: #2e363e;
+display: flex;
+justify-content: center;
+align-self: center;
+border: none;
+text-align: center;
+margin: 0 auto;
+}
+
+.modal-submit.active {
+  cursor: pointer;
+}
+
+.modal-submit.active:hover {
+  background-color: #2e363e;
+  color: #fff;
+  transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+  .modal-container {
+    width: 70vw;
+    min-width: 40vw;
+  }
+}
+
+@media (max-width: 580px) {
+  .modal-container {
+    width: 90vw;
+    padding: 25px 20px;
+  }
+  .input-rows {
+    grid-template-columns: 1fr;
+  }
+}
