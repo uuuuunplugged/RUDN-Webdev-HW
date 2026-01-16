@@ -1,0 +1,44 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  flex: 1;
+}
+
+.contentBox {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.orderSummaryBtn {
+  display: block;
+  margin: 40px auto;
+  padding: 18px 40px;
+  background-color: #FED84C;
+  color: #2e363e;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.orderSummaryBtn:hover {
+  background-color: #2e363e;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .orderSummaryBtn {
+    margin: 30px 20px;
+    width: calc(100% - 40px);
+    padding: 16px 30px;
+    font-size: 16px;
+  }
+}
